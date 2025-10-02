@@ -1,11 +1,41 @@
-import { Title } from "./assets/styles";
+import { Title, Container, TopBackground, Form, ContainerInputs, Input, Button, InputLabel } from "./styles";
 
-function App() {
+function Home() {
   return (
-    <div>
-      <Title>Ok React</Title>
-    </div>
+    <Container>
+      <TopBackground>
+        <img src="" alt="" />
+      </TopBackground>
+
+      <Form action="">
+        <Title>Cadastrar Usuário</Title>
+        <ContainerInputs>
+          <div>
+            <div>
+              <InputLabel>
+                Nome <span>*</span>
+              </InputLabel>
+              <Input type="text" placeholder="Nome do usuário" />
+            </div>
+
+            <div>
+              <InputLabel>
+                Idade <span>*</span>
+              </InputLabel>
+              <Input type="number" placeholder="Idade do usuário" />
+            </div>
+          </div>
+          <div>
+            <InputLabel>
+              E-mail <span>*</span>
+            </InputLabel>
+            <Input type="email" placeholder="E-mail do usuário" />
+          </div>
+        </ContainerInputs>
+        <Button>Cadastrar Usuário</Button>
+      </Form>
+    </Container>
   );
 }
 
-export default App;
+export default Home;
